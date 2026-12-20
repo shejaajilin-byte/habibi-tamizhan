@@ -1,0 +1,292 @@
+
+.contact {
+  width: 100%;
+  min-height: 650px;
+  background: #050505;
+  color: #fff;
+
+  padding: 45px 7%;
+  margin: 0;
+
+  box-sizing: border-box;
+  overflow: hidden;
+
+  scroll-margin-top: 105px;
+}
+
+/* Heading */
+
+.heading {
+  text-align: center;
+  margin-bottom: 35px;
+
+  opacity: 0;
+  transform: translateY(40px);
+
+  transition: 1s ease;
+}
+
+.show .heading {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.topText {
+  color: #aaa;
+  font-size: 13px;
+  letter-spacing: 5px;
+  font-weight: 600;
+}
+
+.heading h2 {
+  font-family: Georgia, serif;
+  font-size: 46px;
+  margin: 15px 0;
+}
+
+.heading h2 span {
+  color: #aaa;
+}
+
+.line {
+  width: 80px;
+  height: 2px;
+  background: #fff;
+  margin: 20px auto;
+}
+
+.subtitle {
+  color: #aaa;
+  font-size: 15px;
+}
+
+/* Profile Card */
+
+.profile {
+  max-width: 550px;
+  margin: 0 auto;
+  padding: 35px 25px;
+
+  text-align: center;
+  background: #101010;
+  border: 1px solid #292929;
+  border-radius: 18px;
+
+  opacity: 0;
+  transform: translateY(60px);
+
+  transition:
+    opacity 1s ease,
+    transform 1s ease,
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.show .profile {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.2s;
+}
+
+.show .profile:hover {
+  transform: translateY(-8px);
+  border-color: #888;
+  box-shadow: 0 10px 35px rgba(255,255,255,0.08);
+}
+
+/* Logo */
+
+.logoBox {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.logoBox img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  transition: 0.4s ease;
+}
+
+.logoBox img:hover {
+  transform: scale(1.08);
+}
+
+/* Profile Details */
+
+.profile h3 {
+  font-family: Georgia, serif;
+  font-size: 25px;
+  letter-spacing: 2px;
+  margin: 10px 0;
+}
+
+.username {
+  color: #999;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.details p,
+.details a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  color: #ccc;
+  font-size: 15px;
+  margin: 0;
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.details svg {
+  color: #fff;
+  font-size: 17px;
+  flex-shrink: 0;
+}
+
+.details a:hover {
+  color: #fff;
+  transform: scale(1.04);
+}
+
+/* Social Links */
+
+.socials {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 28px;
+  flex-wrap: wrap;
+}
+
+.socials a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #fff;
+  text-decoration: none;
+
+  border: 1px solid #777;
+  padding: 12px 25px;
+  border-radius: 30px;
+
+  transition: 0.3s ease;
+}
+
+.socials a:hover {
+  background: #fff;
+  color: #000;
+  transform: translateY(-4px);
+}
+
+/* Bottom */
+
+.bottom {
+  text-align: center;
+  margin-top: 40px;
+
+  opacity: 0;
+  transform: translateY(30px);
+
+  transition: 1s ease;
+}
+
+.show .bottom {
+  opacity: 1;
+  transform: translateY(0);
+  transition-delay: 0.5s;
+}
+
+.bottom h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+
+.bottom p {
+  color: #999;
+  font-size: 13px;
+  letter-spacing: 3px;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .contact {
+    padding: 40px 6%;
+    scroll-margin-top: 85px;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact {
+    padding: 35px 6%;
+  }
+
+  .heading {
+    margin-bottom: 30px;
+  }
+
+  .heading h2 {
+    font-size: 34px;
+  }
+
+  .topText {
+    font-size: 11px;
+    letter-spacing: 3px;
+  }
+
+  .profile {
+    padding: 30px 15px;
+  }
+
+  .profile h3 {
+    font-size: 21px;
+  }
+
+  .details {
+    gap: 15px;
+  }
+
+  .details p,
+  .details a {
+    font-size: 13px;
+    text-align: left;
+  }
+
+  .socials {
+    gap: 12px;
+  }
+
+  .socials a {
+    padding: 10px 18px;
+    font-size: 13px;
+  }
+
+  .bottom {
+    margin-top: 35px;
+  }
+
+  .bottom h3 {
+    font-size: 19px;
+  }
+
+  .bottom p {
+    font-size: 10px;
+    letter-spacing: 2px;
+  }
+}
